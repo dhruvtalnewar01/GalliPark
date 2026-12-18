@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-inter-tight), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --gp-canvas: #ffffff;
+  --gp-surface: #f8fafc;
+  --gp-border: #e2e8f0;
+  --gp-border-hover: #cbd5e1;
+  --gp-ink: #0f172a;
+  --gp-ink-secondary: #334155;
+  --gp-ink-muted: #64748b;
+  --gp-accent: #1d4ed8;
+  --gp-accent-hover: #1e40af;
+  --gp-emerald: #047857;
+  --gp-amber: #b45309;
+  --gp-crimson: #be123c;
+  --gp-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Restrained Optical Liquid Glass: elevated floating map overlays */
+.liquid-glass-surface {
+  background-color: rgba(255, 255, 255, 0.86);
+  background-image: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.84),
+    rgba(248, 250, 252, 0.72)
+  );
+  backdrop-filter: blur(22px) saturate(175%);
+  -webkit-backdrop-filter: blur(22px) saturate(175%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 10px 32px -12px rgba(15, 23, 42, 0.14);
+}
+
+/* Workspace frosted card surface with crisp hairline border */
+.liquid-glass-card {
+  background-color: rgba(255, 255, 255, 0.94);
+  background-image: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.96),
+    rgba(248, 250, 252, 0.9)
+  );
+  border: 1px solid #e2e8f0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    0 4px 16px -8px rgba(15, 23, 42, 0.08);
+}
+
+/* Frosted glass secondary button */
+.liquid-glass-btn {
+  background-color: rgba(255, 255, 255, 0.88);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(248, 250, 252, 0.74)
+  );
+  backdrop-filter: blur(12px) saturate(145%);
+  -webkit-backdrop-filter: blur(12px) saturate(145%);
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 2px 8px -4px rgba(15, 23, 42, 0.12);
+  color: #0f172a;
+}
+
+.liquid-glass-btn:hover:not(:disabled) {
+  border-color: rgba(15, 23, 42, 0.28);
+  background-color: rgba(255, 255, 255, 0.96);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.96),
+    rgba(241, 245, 249, 0.92)
+  );
+}
+
+/* Primary action glass button with top specular sheen & WCAG AA contrast */
+.liquid-glass-btn-primary {
+  background-color: #1d4ed8;
+  background-image: linear-gradient(180deg, #1d4ed8 0%, #1e40af 100%);
+  border: 1px solid #1e3a8a;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 6px 16px -6px rgba(29, 78, 216, 0.35);
+  color: #ffffff;
+}
+
+.liquid-glass-btn-primary:hover:not(:disabled) {
+  background-color: #1e40af;
+  background-image: linear-gradient(180deg, #1e40af 0%, #1e3a8a 100%);
+  border-color: #172554;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass-surface,
+  .liquid-glass-card,
+  .liquid-glass-btn {
+    background: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border: 1px solid #cbd5e1;
+  }
+}
+
+/* Pointer-tracking optical hover physics (neutral/cobalt specular glint) */
+.optical-hover-surface {
+  position: relative;
+  --mx: 50%;
+  --my: 50%;
+  transition:
+    transform 160ms var(--gp-ease),
+    border-color 160ms var(--gp-ease),
+    box-shadow 160ms var(--gp-ease),
+    background-color 160ms var(--gp-ease),
+    color 160ms var(--gp-ease);
+}
+
+.optical-hover-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  background: radial-gradient(
+    220px circle at var(--mx) var(--my),
+    rgba(29, 78, 216, 0.08),
+    rgba(255, 255, 255, 0.18) 42%,
+    transparent 74%
+  );
+  transition: opacity 180ms var(--gp-ease);
+}
+
+.liquid-glass-btn-primary.optical-hover-surface::before {
+  background: radial-gradient(
+    180px circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.16),
+    transparent 70%
+  );
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .optical-hover-surface:hover::before {
+    opacity: 1;
+  }
+
+  .optical-hover-card:hover {
+    border-color: #cbd5e1;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.96),
+      0 10px 24px -10px rgba(15, 23, 42, 0.12);
+    transform: translateY(-1px);
+  }
+
+  .optical-hover-btn:hover:not(:disabled) {
+    transform: scale(1.012) translateY(-1px);
+  }
+}
+
+.optical-hover-btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* Visible keyboard focus ring across all workspace controls */
+.gp-focus-ring:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+.vela-stage {
+  font-family: var(--font-display);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .optical-hover-surface,
+  .optical-hover-surface::before {
+    transition: none;
+  }
+
+  .optical-hover-card:hover,
+  .optical-hover-btn:hover:not(:disabled),
+  .optical-hover-btn:active:not(:disabled) {
+    transform: none;
+  }
+}
+
+/* Keep MapLibre attribution cleanly readable without hiding it */
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.88) !important;
+  color: #475569 !important;
+}
