@@ -1,0 +1,34 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: galipark-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: galipark
+      POSTGRES_USER: galipark
+      POSTGRES_PASSWORD: galipark_dev_password
+    ports:
+      - "54322:5432"
+    volumes:
+      - galipark_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U galipark -d galipark"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7.2-alpine
+    container_name: galipark-redis
+    restart: unless-stopped
+    ports:
+      - "63799:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  galipark_pgdata:

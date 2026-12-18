@@ -1,0 +1,42 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+services/api/.env
+apps/web/.env.local
+!services/api/.env.example
+!apps/web/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/out/
+apps/web/playwright-report/
+apps/web/test-results/
+apps/web/tsconfig.tsbuildinfo
+
+# Tooling & Local Caches
+.vercel/
+.agents/
+skills-lock.json
+
+# Large Raw Datasets, Media Sources & Local Working Drafts
+*.osm.pbf
+western-zone-261216.osm.pbf
+Logo.gif
+VoiceAI.gif
+core_product_prd.md
+frontend_ui_ux_prd.md
+PRD V2.md
+*_voice_ai_setup.md
+docs/*.md
+*.log
+*.wav
