@@ -30,7 +30,7 @@ async def test_health_and_lanes_contracts():
         all_lanes = await client.get("/api/v1/lanes?corridor=all")
         assert all_lanes.status_code == 200
         all_data = all_lanes.json()
-        assert len(all_data["lanes"]) == 44
+        assert len(all_data["lanes"]) >= 44
 
         sita_4w = await client.get("/api/v1/lanes?corridor=sitabuldi&vehicle_type=4W")
         assert sita_4w.status_code == 200

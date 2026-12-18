@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import sys
 from datetime import date, datetime
 from functools import lru_cache
 from pathlib import Path
@@ -13,7 +14,23 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 API_ROOT = Path(__file__).resolve().parent.parent
 ENV_FILE = API_ROOT / ".env"
-SEED_DATA_FILE = API_ROOT / "data" / "nagpur_corridors_seed.json"
+
+
+def _resolve_seed_data_file() -> Path:
+    """Locate nagpur_corridors_seed.json across editable and non-editable layouts."""
+    candidates = (
+        API_ROOT / "data" / "nagpur_corridors_seed.json",
+        Path.cwd() / "data" / "nagpur_corridors_seed.json",
+        Path.cwd() / "services" / "api" / "data" / "nagpur_corridors_seed.json",
+        Path(sys.prefix) / "data" / "nagpur_corridors_seed.json",
+    )
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate
+    return candidates[0]
+
+
+SEED_DATA_FILE = _resolve_seed_data_file()
 IST_TZ = ZoneInfo("Asia/Kolkata")
 
 ParityRule = Literal["P1_ODD", "P2_EVEN"]
