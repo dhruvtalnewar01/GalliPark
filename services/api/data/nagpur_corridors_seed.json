@@ -1,0 +1,2781 @@
+{
+  "metadata": {
+    "source": "Geofabrik Western India OSM PBF (western-zone-261216.osm.pbf)",
+    "osm_attribution": "OpenStreetMap contributors (https://www.openstreetmap.org/copyright)",
+    "regulatory_sources": [
+      "Nagpur Traffic Police May 19, 2025 Sitabuldi Notification (DCP Traffic)",
+      "NMC & Nagpur Traffic Police Zone Review Report (September 2025)"
+    ],
+    "lane_count": 44,
+    "corridors": [
+      "sitabuldi",
+      "dharampeth",
+      "sadar"
+    ],
+    "overflow_lots": {
+      "sitabuldi": "Sitabuldi Multi-Level Parking (Netaji Market)",
+      "dharampeth": "Dharampeth Ram Nagar Municipal Parking Lot",
+      "sadar": "Sadar Mangalwari Municipal Parking Complex"
+    }
+  },
+  "lanes": [
+    {
+      "lane_id": "ngp-sita-modi2-n",
+      "osm_id": 28462034,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Modi Number 2"
+      },
+      "name": "Modi No. 2 Connecting Side Lane (North)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "40m inside, beside Raja Opticals",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.083484,
+            21.1424
+          ],
+          [
+            79.083358,
+            21.143111
+          ],
+          [
+            79.083206,
+            21.143802
+          ],
+          [
+            79.083158,
+            21.143922
+          ],
+          [
+            79.083091,
+            21.144075
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.1424,
+        "lng": 79.083484
+      },
+      "road_width_m": 4.2,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Notification 19-May-2025: 2W Left Side Kerb (Variety Sq - Raja Opticals)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.5
+    },
+    {
+      "lane_id": "ngp-sita-modi2-s",
+      "osm_id": 28462034,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Modi Number 2"
+      },
+      "name": "Modi No. 2 Interior Bay (South)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Beside Ambazari Corner, Modi Lane 2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.083602,
+            21.141801
+          ],
+          [
+            79.083536,
+            21.142104
+          ],
+          [
+            79.083501,
+            21.142264
+          ],
+          [
+            79.083484,
+            21.1424
+          ],
+          [
+            79.083358,
+            21.143111
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.141801,
+        "lng": 79.083602
+      },
+      "road_width_m": 4.1,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 16,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "P1_ODD_ONLY",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Notification 19-May-2025: P1 Odd Date 2W Side Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.44
+    },
+    {
+      "lane_id": "ngp-sita-modi1-n",
+      "osm_id": 28462031,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Modi Number 1"
+      },
+      "name": "Modi No. 1 Side Lane Bay (North)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "35m inside from Silky Lingerie towards Khadi Gram Udyog",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.083098,
+            21.142849
+          ],
+          [
+            79.083047,
+            21.143113
+          ],
+          [
+            79.082935,
+            21.143561
+          ],
+          [
+            79.082901,
+            21.143761
+          ],
+          [
+            79.082848,
+            21.143961
+          ],
+          [
+            79.08287,
+            21.144012
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.142849,
+        "lng": 79.083098
+      },
+      "road_width_m": 4.3,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 20,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Notification 19-May-2025: 2W Left Side Kerb (Silky Lingerie - Khadi Gram Udyog)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.48
+    },
+    {
+      "lane_id": "ngp-sita-modi1-s",
+      "osm_id": 28462031,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Modi Number 1"
+      },
+      "name": "Modi No. 1 Interior Kerb (South)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Near Haldiram's Ambazari Link, Modi Lane 1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.083455,
+            21.141752
+          ],
+          [
+            79.083427,
+            21.141786
+          ],
+          [
+            79.083291,
+            21.141935
+          ],
+          [
+            79.083192,
+            21.142112
+          ],
+          [
+            79.083124,
+            21.1424
+          ],
+          [
+            79.083098,
+            21.142849
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.141752,
+        "lng": 79.083455
+      },
+      "road_width_m": 4.0,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 14,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "P2_EVEN_ONLY",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Notification 19-May-2025: P2 Even Date 2W Side Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.42
+    },
+    {
+      "lane_id": "ngp-sita-modi3-bay",
+      "osm_id": 28462052,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Modi Number 3"
+      },
+      "name": "Modi No. 3 Mid-Block 2W Kerb",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Adjacent to Venkatesh Market & Parekh Jewellers",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.084225,
+            21.141995
+          ],
+          [
+            79.083699,
+            21.143953
+          ],
+          [
+            79.083656,
+            21.144189
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.141995,
+        "lng": 79.084225
+      },
+      "road_width_m": 4.1,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 16,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Notification 19-May-2025: 2W Right Side (Venkatesh Market - Parekh Jewellers)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.52
+    },
+    {
+      "lane_id": "ngp-sita-bata-4w",
+      "osm_id": 28462067,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Variety Sq to Bata - Novelty 4W Bay",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Beside Bata Showroom towards Novelty, Variety Square",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.081038,
+            21.145268
+          ],
+          [
+            79.081229,
+            21.145275
+          ],
+          [
+            79.081376,
+            21.14528
+          ],
+          [
+            79.081982,
+            21.145306
+          ],
+          [
+            79.082167,
+            21.145314
+          ],
+          [
+            79.08231,
+            21.14532
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.145268,
+        "lng": 79.081038
+      },
+      "road_width_m": 6.2,
+      "allowed_2w": false,
+      "allowed_4w": true,
+      "total_capacity": 14,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Notification 19-May-2025: 4W Right Side (Bata Showroom - Novelty)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.5
+    },
+    {
+      "lane_id": "ngp-sita-bombaywala-4w",
+      "osm_id": 28462067,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Bombaywala to Dream Shoppee 4W Kerb",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Opposite Bombaywala towards Dream Shoppee, Sitabuldi Main Rd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.082678,
+            21.14533
+          ],
+          [
+            79.082922,
+            21.145324
+          ],
+          [
+            79.083278,
+            21.145314
+          ],
+          [
+            79.083606,
+            21.145286
+          ],
+          [
+            79.083814,
+            21.145302
+          ],
+          [
+            79.084222,
+            21.145226
+          ],
+          [
+            79.084252,
+            21.145222
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.14533,
+        "lng": 79.082678
+      },
+      "road_width_m": 6.0,
+      "allowed_2w": false,
+      "allowed_4w": true,
+      "total_capacity": 12,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Notification 19-May-2025: 4W Right Side (Bombaywala - Dream Shoppee)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.45
+    },
+    {
+      "lane_id": "ngp-sita-karnewar-2w",
+      "osm_id": 28462057,
+      "osm_highway": "living_street",
+      "osm_tags": {
+        "alt_name": "Karnewar Marg",
+        "highway": "living_street",
+        "lanes": "1",
+        "maxspeed": "10",
+        "name": "Dadasaheb Karnewar Road",
+        "note": "There is a stone Dadasaheb Karnewar Marg erected by NMC at the beginning of Karnewar Marg where it meets Pandit Malviya Road",
+        "oneway": "no",
+        "surface": "concrete;asphalt"
+      },
+      "name": "Dadasaheb Karnewar Marg Side Bay",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Off Pandit Malviya Rd, 70m east of Modi No. 3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.085964,
+            21.143657
+          ],
+          [
+            79.086271,
+            21.143653
+          ],
+          [
+            79.086516,
+            21.143649
+          ],
+          [
+            79.087169,
+            21.143638
+          ],
+          [
+            79.087582,
+            21.143633
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.143657,
+        "lng": 79.085964
+      },
+      "road_width_m": 3.8,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 15,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC / Traffic Police Field Audit: 2W Narrow Lane Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.4
+    },
+    {
+      "lane_id": "ngp-sita-pakodewala-2w",
+      "osm_id": 28462059,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Pakodewala Gali"
+      },
+      "name": "Pakodewala Gali East Side Kerb",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Near Bhiwapurkar Eye Hospital, Sitabuldi East",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.086002,
+            21.144866
+          ],
+          [
+            79.086506,
+            21.14477
+          ],
+          [
+            79.086537,
+            21.144763
+          ],
+          [
+            79.087029,
+            21.14465
+          ],
+          [
+            79.087406,
+            21.144503
+          ],
+          [
+            79.08781,
+            21.144346
+          ],
+          [
+            79.087999,
+            21.144297
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144866,
+        "lng": 79.086002
+      },
+      "road_width_m": 3.6,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 14,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC / Traffic Police Field Audit: 2W Single-Side Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.42
+    },
+    {
+      "lane_id": "ngp-sita-ketkar-link",
+      "osm_id": 992438610,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "source": "maxar"
+      },
+      "name": "Mangala Ketkar North Connector Lane (2W/4W)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Behind Dr. Mangala Ketkar Clinic, North Sitabuldi",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.082395,
+            21.14594
+          ],
+          [
+            79.081902,
+            21.146003
+          ],
+          [
+            79.081878,
+            21.146028
+          ],
+          [
+            79.08185,
+            21.146149
+          ],
+          [
+            79.081855,
+            21.146194
+          ],
+          [
+            79.081825,
+            21.146219
+          ],
+          [
+            79.081382,
+            21.146291
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.14594,
+        "lng": 79.082395
+      },
+      "road_width_m": 4.8,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 15,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Sept 2025 Wide-Lane Re-survey: Permitted Dual-Mode Kerb (2W/4W)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.38
+    },
+    {
+      "lane_id": "ngp-sita-ambazari-east",
+      "osm_id": 281249250,
+      "osm_highway": "secondary",
+      "osm_tags": {
+        "highway": "secondary",
+        "name": "North Ambazari Road",
+        "oneway": "yes"
+      },
+      "name": "North Ambazari Service Bay (Fortune Mall, 2W/4W)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Adjacent to Fortune Mall & Bank of Baroda, Sitabuldi",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.082561,
+            21.141249
+          ],
+          [
+            79.082364,
+            21.141199
+          ],
+          [
+            79.082247,
+            21.141188
+          ],
+          [
+            79.082088,
+            21.141177
+          ],
+          [
+            79.08181,
+            21.141156
+          ],
+          [
+            79.081263,
+            21.141141
+          ],
+          [
+            79.081102,
+            21.14114
+          ],
+          [
+            79.080907,
+            21.141133
+          ],
+          [
+            79.08057,
+            21.141142
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.141249,
+        "lng": 79.082561
+      },
+      "road_width_m": 6.5,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 22,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Traffic Review 2025: Wide Commercial Shoulder (2W/4W)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.52
+    },
+    {
+      "lane_id": "ngp-sita-paliwal-bay",
+      "osm_id": 992438606,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "source": "maxar"
+      },
+      "name": "Paliwal Seva Mandal Side Lane",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Near Paliwal Seva Mandal, Sitabuldi North",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.082627,
+            21.146757
+          ],
+          [
+            79.082564,
+            21.14644
+          ],
+          [
+            79.082525,
+            21.146246
+          ],
+          [
+            79.082395,
+            21.14594
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.146757,
+        "lng": 79.082627
+      },
+      "road_width_m": 4.0,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 12,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "P1_ODD_ONLY",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC / Traffic Police Field Audit: P1 Odd Date 2W Bay",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.35
+    },
+    {
+      "lane_id": "ngp-sita-excl-rajaram",
+      "osm_id": 1304975047,
+      "osm_highway": "living_street",
+      "osm_tags": {
+        "highway": "living_street"
+      },
+      "name": "Rajaram Library Gate Zone (No Parking)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Rajaram Library Gate Approach, Sitabuldi",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.082167,
+            21.145314
+          ],
+          [
+            79.082168,
+            21.145483
+          ],
+          [
+            79.082193,
+            21.14559
+          ],
+          [
+            79.082276,
+            21.1457
+          ],
+          [
+            79.082395,
+            21.14594
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.145314,
+        "lng": 79.082167
+      },
+      "road_width_m": 3.4,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "exclusion",
+      "rule_citation": "EXCLUDED (19-May-2025 Notification): Rajaram Library Gate No-Parking Zone",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.9
+    },
+    {
+      "lane_id": "ngp-sita-excl-temple-bazaar",
+      "osm_id": 1304975045,
+      "osm_highway": "living_street",
+      "osm_tags": {
+        "highway": "living_street"
+      },
+      "name": "Temple Bazaar Entry Road (No Parking)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Road towards Temple Bazaar, Sitabuldi",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.081855,
+            21.146194
+          ],
+          [
+            79.081979,
+            21.146429
+          ],
+          [
+            79.081996,
+            21.146443
+          ],
+          [
+            79.082017,
+            21.14645
+          ],
+          [
+            79.082116,
+            21.146425
+          ],
+          [
+            79.082139,
+            21.146434
+          ],
+          [
+            79.082179,
+            21.146577
+          ],
+          [
+            79.082191,
+            21.146588
+          ],
+          [
+            79.08223,
+            21.146612
+          ],
+          [
+            79.082313,
+            21.146837
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.146194,
+        "lng": 79.081855
+      },
+      "road_width_m": 3.5,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "exclusion",
+      "rule_citation": "EXCLUDED (19-May-2025 Notification): Temple Bazaar Access Exclusion",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.95
+    },
+    {
+      "lane_id": "ngp-sita-excl-telange-gate",
+      "osm_id": 992438608,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "source": "maxar"
+      },
+      "name": "Rakesh Telange Gate Stretch (No Parking)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Gate near Rakesh Telange's House, Sitabuldi",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.083019,
+            21.145661
+          ],
+          [
+            79.082638,
+            21.145771
+          ],
+          [
+            79.082531,
+            21.145816
+          ],
+          [
+            79.082395,
+            21.14594
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.145661,
+        "lng": 79.083019
+      },
+      "road_width_m": 3.2,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "exclusion",
+      "rule_citation": "EXCLUDED (19-May-2025 Notification): Gate Clearance & 30m No-Hawker Buffer",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.85
+    },
+    {
+      "lane_id": "ngp-sita-excl-modi-entries",
+      "osm_id": 225888749,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Modi Lanes 1/2/3 Entry Turns (No Parking)",
+      "corridor": "sitabuldi",
+      "landmark_anchor": "Entry junctions leading into Modi Lanes 1, 2 & 3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.083278,
+            21.145314
+          ],
+          [
+            79.083293,
+            21.144647
+          ],
+          [
+            79.08329,
+            21.144626
+          ],
+          [
+            79.08327,
+            21.144601
+          ],
+          [
+            79.082947,
+            21.144579
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.145314,
+        "lng": 79.083278
+      },
+      "road_width_m": 4.0,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "exclusion",
+      "rule_citation": "EXCLUDED (19-May-2025 Notification): Modi 1/2/3 Entry Turn Prohibition",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.92
+    },
+    {
+      "lane_id": "ngp-dhar-canal-east",
+      "osm_id": 1009546550,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Canal Road"
+      },
+      "name": "Canal Road East Kerb (WHC Junction, 2W/4W)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "50m east off WHC Road, near Paldiwal Polyclinic",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.061441,
+            21.144444
+          ],
+          [
+            79.061583,
+            21.144413
+          ],
+          [
+            79.062206,
+            21.144223
+          ],
+          [
+            79.062581,
+            21.144015
+          ],
+          [
+            79.062768,
+            21.143914
+          ],
+          [
+            79.06284,
+            21.143865
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144444,
+        "lng": 79.061441
+      },
+      "road_width_m": 6.4,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 22,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Dharampeth Zone Notification: Wide Side-Road 2W/4W Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.48
+    },
+    {
+      "lane_id": "ngp-dhar-canal-east-b",
+      "osm_id": 1009546550,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Canal Road"
+      },
+      "name": "Canal Road East Block 2 (4W Bay)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "Beside Dr. Uddanwadikar Eye Hospital",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.06284,
+            21.143865
+          ],
+          [
+            79.062951,
+            21.14379
+          ],
+          [
+            79.063441,
+            21.143418
+          ],
+          [
+            79.063716,
+            21.143159
+          ],
+          [
+            79.063855,
+            21.143027
+          ],
+          [
+            79.064359,
+            21.142997
+          ],
+          [
+            79.064776,
+            21.143045
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.143865,
+        "lng": 79.06284
+      },
+      "road_width_m": 5.8,
+      "allowed_2w": false,
+      "allowed_4w": true,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "P1_ODD_ONLY",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Traffic Review 2025: P1 Odd Date 4W Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.42
+    },
+    {
+      "lane_id": "ngp-dhar-canal-west",
+      "osm_id": 28463258,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Canal Road"
+      },
+      "name": "Canal Road West Kerb (Gokulpeth Link, 2W/4W)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "45m west of WHC Road, near Sudama Talkies & Haldiram's",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.059071,
+            21.144547
+          ],
+          [
+            79.059411,
+            21.144525
+          ],
+          [
+            79.059917,
+            21.144555
+          ],
+          [
+            79.060356,
+            21.144581
+          ],
+          [
+            79.060461,
+            21.144575
+          ],
+          [
+            79.06075,
+            21.144557
+          ],
+          [
+            79.060991,
+            21.144541
+          ],
+          [
+            79.061348,
+            21.144466
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144547,
+        "lng": 79.059071
+      },
+      "road_width_m": 6.1,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 20,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Dharampeth Zone Notification: Dual-Mode Shoulder Bay",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.46
+    },
+    {
+      "lane_id": "ngp-dhar-canal-west-deep",
+      "osm_id": 28463258,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential",
+        "name": "Canal Road"
+      },
+      "name": "Canal Road Gokulpeth Residential Bay (2W/4W)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "180m west off WHC Road towards Dande Hospital",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.05706,
+            21.145422
+          ],
+          [
+            79.057175,
+            21.145328
+          ],
+          [
+            79.057454,
+            21.145101
+          ],
+          [
+            79.057841,
+            21.144901
+          ],
+          [
+            79.058227,
+            21.144717
+          ],
+          [
+            79.058639,
+            21.144613
+          ],
+          [
+            79.059042,
+            21.144549
+          ],
+          [
+            79.059071,
+            21.144547
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.145422,
+        "lng": 79.05706
+      },
+      "road_width_m": 5.2,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 16,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC / Traffic Police Audit: Residential Spillover-Capped Bay (2W/4W)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.35
+    },
+    {
+      "lane_id": "ngp-dhar-sparsh-lane",
+      "osm_id": 226089115,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Sparsh Clinic Connecting Lane",
+      "corridor": "dharampeth",
+      "landmark_anchor": "Beside Sparsh Clinics, off WHC Road",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.061402,
+            21.144738
+          ],
+          [
+            79.060824,
+            21.144808
+          ],
+          [
+            79.06077,
+            21.144825
+          ],
+          [
+            79.060511,
+            21.144901
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144738,
+        "lng": 79.061402
+      },
+      "road_width_m": 4.2,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 14,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Dharampeth Audit: 2W Side-Lane Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.44
+    },
+    {
+      "lane_id": "ngp-dhar-lawsq-south",
+      "osm_id": 226089117,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Law College Sq South Connector (2W/4W)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "110m south-east of Law College Square & Cafe Coffee Day",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.061674,
+            21.145526
+          ],
+          [
+            79.062263,
+            21.145371
+          ],
+          [
+            79.062876,
+            21.145239
+          ],
+          [
+            79.063513,
+            21.14517
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.145526,
+        "lng": 79.061674
+      },
+      "road_width_m": 5.4,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Sept 2025 Review: 5.4m Wide Connector Permitted 2W/4W",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.46
+    },
+    {
+      "lane_id": "ngp-dhar-gadge-east",
+      "osm_id": 93466774,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Khare Town Diagonal Connector",
+      "corridor": "dharampeth",
+      "landmark_anchor": "Opposite Om Surgical Hospital, Khare Town",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.063109,
+            21.14292
+          ],
+          [
+            79.062412,
+            21.1434
+          ],
+          [
+            79.062219,
+            21.14358
+          ],
+          [
+            79.062015,
+            21.14357
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.14292,
+        "lng": 79.063109
+      },
+      "road_width_m": 4.4,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 14,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Field Audit: 2W Khare Town Residential Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.4
+    },
+    {
+      "lane_id": "ngp-dhar-sudama-east",
+      "osm_id": 314531545,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Sudama Talkies East Parallel Lane",
+      "corridor": "dharampeth",
+      "landmark_anchor": "80m east of Sudama Talkies & Haldiram's WHC Rd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.06174,
+            21.142329
+          ],
+          [
+            79.061897,
+            21.14299
+          ],
+          [
+            79.061973,
+            21.143386
+          ],
+          [
+            79.062009,
+            21.143469
+          ],
+          [
+            79.062015,
+            21.14357
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.142329,
+        "lng": 79.06174
+      },
+      "road_width_m": 4.3,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 16,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Dharampeth Audit: 2W Market Relief Bay",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.5
+    },
+    {
+      "lane_id": "ngp-dhar-whc-west1",
+      "osm_id": 93620644,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "WHC West Parallel Lane (Sudama Rear, 2W/4W)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "Directly behind Haldiram's & Sudama Talkies, Dharampeth",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.060991,
+            21.144541
+          ],
+          [
+            79.060594,
+            21.143187
+          ],
+          [
+            79.060401,
+            21.142351
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144541,
+        "lng": 79.060991
+      },
+      "road_width_m": 4.9,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 16,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Sept 2025 Re-survey: 4.9m Wide 2W/4W Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.45
+    },
+    {
+      "lane_id": "ngp-dhar-ccd-lane",
+      "osm_id": 226089124,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Coffee House West Side Lane",
+      "corridor": "dharampeth",
+      "landmark_anchor": "Behind Cafe Coffee Day, Law College Square",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.06077,
+            21.144825
+          ],
+          [
+            79.060996,
+            21.145901
+          ],
+          [
+            79.061019,
+            21.146013
+          ],
+          [
+            79.060876,
+            21.146031
+          ],
+          [
+            79.060686,
+            21.146058
+          ],
+          [
+            79.060536,
+            21.146082
+          ],
+          [
+            79.05983,
+            21.146181
+          ],
+          [
+            79.059642,
+            21.146208
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144825,
+        "lng": 79.06077
+      },
+      "road_width_m": 4.1,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 15,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "P2_EVEN_ONLY",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Field Audit: P2 Even Date 2W Side Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.38
+    },
+    {
+      "lane_id": "ngp-dhar-gs-college-lane",
+      "osm_id": 226089114,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "GS Commerce College East Lane (2W/4W)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "Adjacent to GS College of Commerce & Economics",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.062716,
+            21.144148
+          ],
+          [
+            79.062767,
+            21.144323
+          ],
+          [
+            79.062876,
+            21.145239
+          ],
+          [
+            79.063016,
+            21.146532
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144148,
+        "lng": 79.062716
+      },
+      "road_width_m": 4.7,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 20,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Field Audit: Campus Buffer (2W/4W) Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.42
+    },
+    {
+      "lane_id": "ngp-dhar-ganga-care-lane",
+      "osm_id": 226089099,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Shankar Nagar Link (Ganga Care Approach, 2W/4W)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "70m west of Ganga Care Hospital",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.063643,
+            21.146456
+          ],
+          [
+            79.063513,
+            21.14517
+          ],
+          [
+            79.063537,
+            21.145102
+          ],
+          [
+            79.063641,
+            21.145056
+          ],
+          [
+            79.063761,
+            21.145028
+          ],
+          [
+            79.064018,
+            21.145019
+          ],
+          [
+            79.064489,
+            21.145005
+          ],
+          [
+            79.06515,
+            21.144994
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.146456,
+        "lng": 79.063643
+      },
+      "road_width_m": 5.5,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Sept 2025 Audit: 5.5m Residential Collector Kerb (2W/4W)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.4
+    },
+    {
+      "lane_id": "ngp-dhar-excl-law-gate",
+      "osm_id": 371993713,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Dr. Ambedkar Law College Gate (No Parking)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "Law College Square Signal & College Entry Gate",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.061019,
+            21.146013
+          ],
+          [
+            79.061036,
+            21.146104
+          ],
+          [
+            79.061139,
+            21.146523
+          ],
+          [
+            79.061159,
+            21.146816
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.146013,
+        "lng": 79.061019
+      },
+      "road_width_m": 4.0,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "exclusion",
+      "rule_citation": "EXCLUDED: Traffic Signal & College Gate 50m No-Parking Buffer",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.9
+    },
+    {
+      "lane_id": "ngp-dhar-excl-whc-main",
+      "osm_id": 1219513189,
+      "osm_highway": "primary",
+      "osm_tags": {
+        "highway": "primary",
+        "name": "West High Court Road",
+        "oneway": "yes"
+      },
+      "name": "WHC Main Carriageway Median (No Parking)",
+      "corridor": "dharampeth",
+      "landmark_anchor": "West High Court Main Arterial, Dharampeth",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.061441,
+            21.144444
+          ],
+          [
+            79.061233,
+            21.14371
+          ],
+          [
+            79.061105,
+            21.143242
+          ],
+          [
+            79.061008,
+            21.14276
+          ],
+          [
+            79.060932,
+            21.142344
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.144444,
+        "lng": 79.061441
+      },
+      "road_width_m": 9.0,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "exclusion",
+      "rule_citation": "EXCLUDED: Main Arterial Flow Lane (No Kerb Stopping)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.95
+    },
+    {
+      "lane_id": "ngp-sada-mount-east",
+      "osm_id": 225372076,
+      "osm_highway": "tertiary",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Mount Road",
+        "oneway": "yes"
+      },
+      "name": "Mount Road East Kerb (Ashoka - City Premier, 2W/4W)",
+      "corridor": "sadar",
+      "landmark_anchor": "Opposite Ashoka Restaurant & City Premier College",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.082455,
+            21.15805
+          ],
+          [
+            79.082316,
+            21.158103
+          ],
+          [
+            79.081108,
+            21.158556
+          ],
+          [
+            79.079648,
+            21.159051
+          ],
+          [
+            79.079516,
+            21.159085
+          ],
+          [
+            79.079185,
+            21.159212
+          ],
+          [
+            79.079042,
+            21.159306
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.15805,
+        "lng": 79.082455
+      },
+      "road_width_m": 6.6,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 24,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Sadar Notification (Sept 2025 Verified): Mount Road East 2W/4W Bay",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.5
+    },
+    {
+      "lane_id": "ngp-sada-mount-west",
+      "osm_id": 1114900454,
+      "osm_highway": "tertiary",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Mount Road",
+        "oneway": "no"
+      },
+      "name": "Mount Road West Kerb (Liberty - Ajit Clinic, 2W/4W)",
+      "corridor": "sadar",
+      "landmark_anchor": "Beside Ajit Clinic & Shanti Mohan Hospital, Mount Rd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.079042,
+            21.159306
+          ],
+          [
+            79.078434,
+            21.159531
+          ],
+          [
+            79.078402,
+            21.159541
+          ],
+          [
+            79.077722,
+            21.159793
+          ],
+          [
+            79.077533,
+            21.159831
+          ],
+          [
+            79.077199,
+            21.159837
+          ],
+          [
+            79.076951,
+            21.159841
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.159306,
+        "lng": 79.079042
+      },
+      "road_width_m": 6.4,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 20,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Sadar Notification: Mount Road West Designated 2W/4W Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.46
+    },
+    {
+      "lane_id": "ngp-sada-samullah-w",
+      "osm_id": 225644646,
+      "osm_highway": "tertiary",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Samullah Khan road"
+      },
+      "name": "Samullah Khan Road West Side Bay (2W/4W)",
+      "corridor": "sadar",
+      "landmark_anchor": "60m north of Mount Rd towards Dinshaw's, Sadar",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.076476,
+            21.160207
+          ],
+          [
+            79.07652,
+            21.160346
+          ],
+          [
+            79.076692,
+            21.160937
+          ],
+          [
+            79.076797,
+            21.161285
+          ],
+          [
+            79.076822,
+            21.161364
+          ],
+          [
+            79.076907,
+            21.161615
+          ],
+          [
+            79.076963,
+            21.16175
+          ],
+          [
+            79.077035,
+            21.161897
+          ],
+          [
+            79.077116,
+            21.162001
+          ],
+          [
+            79.077306,
+            21.162128
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.160207,
+        "lng": 79.076476
+      },
+      "road_width_m": 5.4,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Sadar Zone Review: Samullah Khan Marg Dual-Mode Kerb (2W/4W)",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.45
+    },
+    {
+      "lane_id": "ngp-sada-samullah-e",
+      "osm_id": 225644646,
+      "osm_highway": "tertiary",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Samullah Khan road"
+      },
+      "name": "Samullah Khan Road East Kerb (Dinshaw's, 2W/4W)",
+      "corridor": "sadar",
+      "landmark_anchor": "Beside Dinshaw's & Nisar Clinic, Sadar",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.077306,
+            21.162128
+          ],
+          [
+            79.077461,
+            21.162184
+          ],
+          [
+            79.077652,
+            21.162165
+          ],
+          [
+            79.077896,
+            21.162142
+          ],
+          [
+            79.078451,
+            21.162036
+          ],
+          [
+            79.078608,
+            21.16198
+          ],
+          [
+            79.078868,
+            21.161886
+          ],
+          [
+            79.079123,
+            21.161792
+          ],
+          [
+            79.079394,
+            21.161693
+          ],
+          [
+            79.079506,
+            21.161687
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.162128,
+        "lng": 79.077306
+      },
+      "road_width_m": 5.2,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 16,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "P1_ODD_ONLY",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Field Audit: P1 Odd Date 2W/4W Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.42
+    },
+    {
+      "lane_id": "ngp-sada-mangalwari-bay",
+      "osm_id": 225644674,
+      "osm_highway": "tertiary",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Mangalwari Bazaar Marg",
+        "oneway": "no"
+      },
+      "name": "Mangalwari Bazaar Marg Market Bay",
+      "corridor": "sadar",
+      "landmark_anchor": "Opposite Sadar Mangalwari Market",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.079535,
+            21.163427
+          ],
+          [
+            79.079677,
+            21.163479
+          ],
+          [
+            79.080094,
+            21.163695
+          ],
+          [
+            79.081238,
+            21.164563
+          ],
+          [
+            79.081316,
+            21.164624
+          ],
+          [
+            79.081414,
+            21.164702
+          ],
+          [
+            79.081792,
+            21.165002
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.163427,
+        "lng": 79.079535
+      },
+      "road_width_m": 4.3,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 22,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Sadar Notification: 2W Market Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.52
+    },
+    {
+      "lane_id": "ngp-sada-residency-north",
+      "osm_id": 371993730,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Residency-Mount Connecting Lane (North)",
+      "corridor": "sadar",
+      "landmark_anchor": "Behind Ajit Clinic, Sadar Residency Sector",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.078516,
+            21.161044
+          ],
+          [
+            79.078426,
+            21.160695
+          ],
+          [
+            79.078382,
+            21.160519
+          ],
+          [
+            79.078357,
+            21.160365
+          ],
+          [
+            79.078379,
+            21.160281
+          ],
+          [
+            79.078463,
+            21.160206
+          ],
+          [
+            79.078578,
+            21.160152
+          ],
+          [
+            79.078617,
+            21.1601
+          ],
+          [
+            79.078626,
+            21.160034
+          ],
+          [
+            79.078434,
+            21.159531
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.161044,
+        "lng": 79.078516
+      },
+      "road_width_m": 4.2,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 16,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Field Audit: 2W Sadar Connecting Lane",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.4
+    },
+    {
+      "lane_id": "ngp-sada-residency-central",
+      "osm_id": 1123574268,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "City Book Shop Side Lane",
+      "corridor": "sadar",
+      "landmark_anchor": "55m east of City Book Shop, Sadar",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.078402,
+            21.159541
+          ],
+          [
+            79.078138,
+            21.158957
+          ],
+          [
+            79.077687,
+            21.159106
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.159541,
+        "lng": 79.078402
+      },
+      "road_width_m": 4.4,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 15,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Sadar Notification: 2W Side-Street Bay",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.46
+    },
+    {
+      "lane_id": "ngp-sada-redcross-bay",
+      "osm_id": 27210946,
+      "osm_highway": "tertiary",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Red Cross Road",
+        "oneway": "yes"
+      },
+      "name": "Red Cross Road West Kerb (Sadar, 2W/4W)",
+      "corridor": "sadar",
+      "landmark_anchor": "Opposite City Book Shop to Crossword Link, Sadar",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.076651,
+            21.159698
+          ],
+          [
+            79.076502,
+            21.159253
+          ],
+          [
+            79.076185,
+            21.158695
+          ],
+          [
+            79.076138,
+            21.158611
+          ],
+          [
+            79.075985,
+            21.15832
+          ],
+          [
+            79.075952,
+            21.158259
+          ],
+          [
+            79.075812,
+            21.157966
+          ],
+          [
+            79.075222,
+            21.156656
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.159698,
+        "lng": 79.076651
+      },
+      "road_width_m": 5.8,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 20,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Sadar Notification: Red Cross Rd 2W/4W Designated Stretch",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.48
+    },
+    {
+      "lane_id": "ngp-sada-crossword-link",
+      "osm_id": 1298756989,
+      "osm_highway": "secondary",
+      "osm_tags": {
+        "highway": "secondary"
+      },
+      "name": "Residency Road Cross Link (Crossword, 4W Bay)",
+      "corridor": "sadar",
+      "landmark_anchor": "120m north of Crossword Books, Residency Rd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.079476,
+            21.157128
+          ],
+          [
+            79.079433,
+            21.157128
+          ],
+          [
+            79.078966,
+            21.157124
+          ],
+          [
+            79.078763,
+            21.157148
+          ],
+          [
+            79.078661,
+            21.157177
+          ],
+          [
+            79.078423,
+            21.157257
+          ],
+          [
+            79.077643,
+            21.157596
+          ],
+          [
+            79.076643,
+            21.15804
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.157128,
+        "lng": 79.079476
+      },
+      "road_width_m": 6.2,
+      "allowed_2w": false,
+      "allowed_4w": true,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "nmc_notified",
+      "rule_citation": "NMC Sadar Notification: Residency Rd 4W Designated Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.44
+    },
+    {
+      "lane_id": "ngp-sada-vims-lane",
+      "osm_id": 371450425,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "SFS College - IT Park Side Bay (4W Bay)",
+      "corridor": "sadar",
+      "landmark_anchor": "Beside SFS High School & IT Park, Sadar East",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.079752,
+            21.160158
+          ],
+          [
+            79.080183,
+            21.160058
+          ],
+          [
+            79.082079,
+            21.159525
+          ],
+          [
+            79.082643,
+            21.159364
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.160158,
+        "lng": 79.079752
+      },
+      "road_width_m": 5.0,
+      "allowed_2w": false,
+      "allowed_4w": true,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "P2_EVEN_ONLY",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Field Audit: P2 Even Date 4W Bay",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.36
+    },
+    {
+      "lane_id": "ngp-sada-civil-lines-w",
+      "osm_id": 27210960,
+      "osm_highway": "tertiary",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Civil Lines Road",
+        "oneway": "yes"
+      },
+      "name": "Civil Lines - Residency South Shoulder (2W/4W)",
+      "corridor": "sadar",
+      "landmark_anchor": "Near Crossword & Apple Store, Civil Lines / Sadar Border",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.078967,
+            21.155775
+          ],
+          [
+            79.0789,
+            21.156001
+          ],
+          [
+            79.078686,
+            21.15651
+          ],
+          [
+            79.078619,
+            21.156733
+          ],
+          [
+            79.078601,
+            21.156845
+          ],
+          [
+            79.078597,
+            21.156918
+          ],
+          [
+            79.078607,
+            21.15702
+          ],
+          [
+            79.078631,
+            21.1571
+          ],
+          [
+            79.078661,
+            21.157177
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.155775,
+        "lng": 79.078967
+      },
+      "road_width_m": 6.0,
+      "allowed_2w": true,
+      "allowed_4w": true,
+      "total_capacity": 18,
+      "residential_cap_ratio": 0.85,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Sept 2025 Review: 6.0m Dual-Mode Shoulder Bay",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.45
+    },
+    {
+      "lane_id": "ngp-sada-ashoka-rear",
+      "osm_id": 371993733,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Ashoka Hotel Rear Side Lane",
+      "corridor": "sadar",
+      "landmark_anchor": "Behind Ashoka Restaurant, Sadar",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.079341,
+            21.159356
+          ],
+          [
+            79.079362,
+            21.159368
+          ],
+          [
+            79.079362,
+            21.159449
+          ],
+          [
+            79.07925,
+            21.159644
+          ],
+          [
+            79.079301,
+            21.159697
+          ],
+          [
+            79.079347,
+            21.159932
+          ],
+          [
+            79.079472,
+            21.160032
+          ],
+          [
+            79.079625,
+            21.160082
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.159356,
+        "lng": 79.079341
+      },
+      "road_width_m": 3.9,
+      "allowed_2w": true,
+      "allowed_4w": false,
+      "total_capacity": 14,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "field_audited",
+      "rule_citation": "NMC Field Audit: 2W Rear Service Kerb",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.41
+    },
+    {
+      "lane_id": "ngp-sada-excl-chhawni-sq",
+      "osm_id": 371993701,
+      "osm_highway": "residential",
+      "osm_tags": {
+        "highway": "residential"
+      },
+      "name": "Chhawni Chowk Turn Buffer (No Parking)",
+      "corridor": "sadar",
+      "landmark_anchor": "Red Cross & Mount Rd Roundabout Junction",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.076868,
+            21.159861
+          ],
+          [
+            79.076888,
+            21.159935
+          ],
+          [
+            79.0771,
+            21.16042
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.159861,
+        "lng": 79.076868
+      },
+      "road_width_m": 4.2,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "exclusion",
+      "rule_citation": "EXCLUDED: Junction 50m No-Parking Clearance",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.9
+    },
+    {
+      "lane_id": "ngp-sada-excl-itpark-service",
+      "osm_id": 738098837,
+      "osm_highway": "service",
+      "osm_tags": {
+        "highway": "service"
+      },
+      "name": "Sadar Private Service Loop (Unverified)",
+      "corridor": "sadar",
+      "landmark_anchor": "Private Campus Service Loop off Mount Rd",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.079742,
+            21.160841
+          ],
+          [
+            79.079793,
+            21.160654
+          ],
+          [
+            79.0799,
+            21.160259
+          ],
+          [
+            79.0801,
+            21.160306
+          ],
+          [
+            79.079973,
+            21.16089
+          ]
+        ]
+      },
+      "entry_point": {
+        "lat": 21.160841,
+        "lng": 79.079742
+      },
+      "road_width_m": 3.5,
+      "allowed_2w": false,
+      "allowed_4w": false,
+      "total_capacity": 0,
+      "residential_cap_ratio": 0.8,
+      "parity_mode": "BOTH",
+      "verification_status": "unverified",
+      "rule_citation": "EXCLUDED: Unverified Private Service Access Loop",
+      "is_blocked": false,
+      "prior_peak_occupancy": 0.8
+    }
+  ],
+  "landmark_aliases": [
+    {
+      "canonical_name": "Variety Square, Sitabuldi",
+      "alias_text": "variety square",
+      "corridor": "sitabuldi",
+      "lat": 21.145268,
+      "lng": 79.081038
+    },
+    {
+      "canonical_name": "Variety Square, Sitabuldi",
+      "alias_text": "variety chowk",
+      "corridor": "sitabuldi",
+      "lat": 21.145268,
+      "lng": 79.081038
+    },
+    {
+      "canonical_name": "Variety Square, Sitabuldi",
+      "alias_text": "variety",
+      "corridor": "sitabuldi",
+      "lat": 21.145268,
+      "lng": 79.081038
+    },
+    {
+      "canonical_name": "Sitabuldi Main Road",
+      "alias_text": "sitabuldi",
+      "corridor": "sitabuldi",
+      "lat": 21.14528,
+      "lng": 79.082167
+    },
+    {
+      "canonical_name": "Sitabuldi Main Road",
+      "alias_text": "buldi",
+      "corridor": "sitabuldi",
+      "lat": 21.14528,
+      "lng": 79.082167
+    },
+    {
+      "canonical_name": "Sitabuldi Main Road",
+      "alias_text": "burdi",
+      "corridor": "sitabuldi",
+      "lat": 21.14528,
+      "lng": 79.082167
+    },
+    {
+      "canonical_name": "Sitabuldi Main Road",
+      "alias_text": "sitabardi",
+      "corridor": "sitabuldi",
+      "lat": 21.14528,
+      "lng": 79.082167
+    },
+    {
+      "canonical_name": "Raja Opticals, Sitabuldi",
+      "alias_text": "raja opticals",
+      "corridor": "sitabuldi",
+      "lat": 21.144075,
+      "lng": 79.083091
+    },
+    {
+      "canonical_name": "Bata Showroom, Variety Square",
+      "alias_text": "bata showroom",
+      "corridor": "sitabuldi",
+      "lat": 21.145275,
+      "lng": 79.081376
+    },
+    {
+      "canonical_name": "Khadi Gram Udyog, Sitabuldi",
+      "alias_text": "khadi gram udyog",
+      "corridor": "sitabuldi",
+      "lat": 21.144012,
+      "lng": 79.08287
+    },
+    {
+      "canonical_name": "Modi Lane 1, Sitabuldi",
+      "alias_text": "modi lane 1",
+      "corridor": "sitabuldi",
+      "lat": 21.143561,
+      "lng": 79.082935
+    },
+    {
+      "canonical_name": "Modi Lane 2, Sitabuldi",
+      "alias_text": "modi lane 2",
+      "corridor": "sitabuldi",
+      "lat": 21.143802,
+      "lng": 79.083206
+    },
+    {
+      "canonical_name": "Modi Lane 3, Sitabuldi",
+      "alias_text": "modi lane 3",
+      "corridor": "sitabuldi",
+      "lat": 21.143953,
+      "lng": 79.083699
+    },
+    {
+      "canonical_name": "Fortune Mall, Sitabuldi",
+      "alias_text": "fortune mall",
+      "corridor": "sitabuldi",
+      "lat": 21.140984,
+      "lng": 79.081927
+    },
+    {
+      "canonical_name": "Munje Square, Sitabuldi",
+      "alias_text": "munje square",
+      "corridor": "sitabuldi",
+      "lat": 21.145178,
+      "lng": 79.085252
+    },
+    {
+      "canonical_name": "Netaji Market, Sitabuldi",
+      "alias_text": "netaji market",
+      "corridor": "sitabuldi",
+      "lat": 21.1462,
+      "lng": 79.0846
+    },
+    {
+      "canonical_name": "Mahatma Gandhi Statue, Sitabuldi",
+      "alias_text": "gandhi statue",
+      "corridor": "sitabuldi",
+      "lat": 21.14326,
+      "lng": 79.081128
+    },
+    {
+      "canonical_name": "West High Court Road, Dharampeth",
+      "alias_text": "whc road",
+      "corridor": "dharampeth",
+      "lat": 21.144444,
+      "lng": 79.061441
+    },
+    {
+      "canonical_name": "West High Court Road, Dharampeth",
+      "alias_text": "west high court road",
+      "corridor": "dharampeth",
+      "lat": 21.144444,
+      "lng": 79.061441
+    },
+    {
+      "canonical_name": "West High Court Road, Dharampeth",
+      "alias_text": "dharampeth",
+      "corridor": "dharampeth",
+      "lat": 21.144444,
+      "lng": 79.061441
+    },
+    {
+      "canonical_name": "Canal Road, Dharampeth",
+      "alias_text": "canal road",
+      "corridor": "dharampeth",
+      "lat": 21.144444,
+      "lng": 79.061441
+    },
+    {
+      "canonical_name": "Law College Square, Dharampeth",
+      "alias_text": "law college square",
+      "corridor": "dharampeth",
+      "lat": 21.146644,
+      "lng": 79.061985
+    },
+    {
+      "canonical_name": "Law College Square, Dharampeth",
+      "alias_text": "law college",
+      "corridor": "dharampeth",
+      "lat": 21.146644,
+      "lng": 79.061985
+    },
+    {
+      "canonical_name": "Sudama Talkies, Dharampeth",
+      "alias_text": "sudama talkies",
+      "corridor": "dharampeth",
+      "lat": 21.141326,
+      "lng": 79.060953
+    },
+    {
+      "canonical_name": "Haldiram's, Dharampeth",
+      "alias_text": "haldirams dharampeth",
+      "corridor": "dharampeth",
+      "lat": 21.141494,
+      "lng": 79.060876
+    },
+    {
+      "canonical_name": "Coffee House Square, Dharampeth",
+      "alias_text": "coffee house",
+      "corridor": "dharampeth",
+      "lat": 21.146568,
+      "lng": 79.061285
+    },
+    {
+      "canonical_name": "Gokulpeth Market, Dharampeth",
+      "alias_text": "gokulpeth",
+      "corridor": "dharampeth",
+      "lat": 21.145101,
+      "lng": 79.057454
+    },
+    {
+      "canonical_name": "Ganga Care Hospital, Dharampeth",
+      "alias_text": "ganga care",
+      "corridor": "dharampeth",
+      "lat": 21.146077,
+      "lng": 79.066021
+    },
+    {
+      "canonical_name": "Residency Road, Sadar",
+      "alias_text": "residency road",
+      "corridor": "sadar",
+      "lat": 21.158259,
+      "lng": 79.076102
+    },
+    {
+      "canonical_name": "Mount Road, Sadar",
+      "alias_text": "mount road",
+      "corridor": "sadar",
+      "lat": 21.159306,
+      "lng": 79.079042
+    },
+    {
+      "canonical_name": "Sadar Bazaar, Nagpur",
+      "alias_text": "sadar",
+      "corridor": "sadar",
+      "lat": 21.159306,
+      "lng": 79.079042
+    },
+    {
+      "canonical_name": "Sadar Bazaar, Nagpur",
+      "alias_text": "sadar bazaar",
+      "corridor": "sadar",
+      "lat": 21.159306,
+      "lng": 79.079042
+    },
+    {
+      "canonical_name": "Liberty Cinema, Sadar",
+      "alias_text": "liberty cinema",
+      "corridor": "sadar",
+      "lat": 21.159831,
+      "lng": 79.077533
+    },
+    {
+      "canonical_name": "City Book Shop, Sadar",
+      "alias_text": "city book shop",
+      "corridor": "sadar",
+      "lat": 21.157716,
+      "lng": 79.076833
+    },
+    {
+      "canonical_name": "Crossword, Sadar",
+      "alias_text": "crossword",
+      "corridor": "sadar",
+      "lat": 21.155797,
+      "lng": 79.078822
+    },
+    {
+      "canonical_name": "Mangalwari Bazaar, Sadar",
+      "alias_text": "mangalwari",
+      "corridor": "sadar",
+      "lat": 21.163695,
+      "lng": 79.080094
+    },
+    {
+      "canonical_name": "Dinshaw's, Sadar",
+      "alias_text": "dinshaws",
+      "corridor": "sadar",
+      "lat": 21.160785,
+      "lng": 79.079816
+    },
+    {
+      "canonical_name": "Ashoka Restaurant, Sadar",
+      "alias_text": "ashoka",
+      "corridor": "sadar",
+      "lat": 21.159276,
+      "lng": 79.079846
+    }
+  ],
+  "stewards": [
+    {
+      "steward_id": "stw_sita_04",
+      "display_name": "Modi Lane 2 Shopkeeper",
+      "assigned_lane_id": "ngp-sita-modi2-n",
+      "trust_score": 0.88
+    },
+    {
+      "steward_id": "stw_sita_01",
+      "display_name": "Modi Lane 1 Watchman",
+      "assigned_lane_id": "ngp-sita-modi1-n",
+      "trust_score": 0.85
+    },
+    {
+      "steward_id": "stw_sita_02",
+      "display_name": "Variety Square Bay Steward",
+      "assigned_lane_id": "ngp-sita-bata-4w",
+      "trust_score": 0.9
+    },
+    {
+      "steward_id": "stw_sita_03",
+      "display_name": "Karnewar Marg Shopkeeper",
+      "assigned_lane_id": "ngp-sita-karnewar-2w",
+      "trust_score": 0.82
+    },
+    {
+      "steward_id": "stw_dhar_01",
+      "display_name": "WHC Canal Road Steward",
+      "assigned_lane_id": "ngp-dhar-canal-east",
+      "trust_score": 0.86
+    },
+    {
+      "steward_id": "stw_dhar_02",
+      "display_name": "Sudama Lane Watchman",
+      "assigned_lane_id": "ngp-dhar-sudama-east",
+      "trust_score": 0.84
+    },
+    {
+      "steward_id": "stw_sada_01",
+      "display_name": "Mount Road Bay Steward",
+      "assigned_lane_id": "ngp-sada-mount-east",
+      "trust_score": 0.89
+    },
+    {
+      "steward_id": "stw_sada_02",
+      "display_name": "Mangalwari Market Watchman",
+      "assigned_lane_id": "ngp-sada-mangalwari-bay",
+      "trust_score": 0.83
+    }
+  ]
+}
